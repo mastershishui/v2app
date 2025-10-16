@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - Pinoy Translator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="ai-chat-body">
+    <!-- Background Decoration -->
+    <div class="bg-decoration">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+    </div>
+
+    
+
+    <!-- AI Chat Container -->
+    <div class="ai-chat-container">
+        <div class="chat-header text-center mb-2">
+            <h1 class="text-gradient">
+                <i class="fas fa-robot"></i>
+                AI Translation Assistant
+            </h1>
+            <p class="text-light">Your intelligent guide to Philippine languages</p>
+        </div>
+        
+        <div class="chat-wrapper">
+            <!-- Chat Messages -->
+            <div class="chat-messages" id="chatMessages">
+                <div class="message ai-message fade-in">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>👋 Hello! I'm your AI translation assistant. I can help you with:</p>
+                        <ul>
+                            <li>📝 <strong>Translation explanations</strong> - Understand nuances</li>
+                            <li>🔤 <strong>Grammar and usage tips</strong> - Speak like a local</li>
+                            <li>🇵🇭 <strong>Cultural context</strong> - Beyond literal translations</li>
+                            <li>💬 <strong>Language learning advice</strong> - Effective strategies</li>
+                        </ul>
+                        <p>What would you like to know about Philippine languages today? 🌟</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Chat Input -->
+            <div class="chat-input-container">
+                <div class="chat-input-wrapper">
+                    <textarea 
+                        id="chatInput" 
+                        class="form-input"
+                        placeholder="Ask me anything about translations, culture, or language learning..."
+                        rows="1"
+                    ></textarea>
+                    <button id="sendMessage" class="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                
+                <div class="chat-suggestions">
+                    <button class="suggestion-btn" data-prompt="Explain the difference between Tagalog and Bisaya">
+                        <i class="fas fa-code-branch"></i>
+                        Tagalog vs Bisaya
+                    </button>
+                    <button class="suggestion-btn" data-prompt="How do I say 'I love you' in different Philippine languages?">
+                        <i class="fas fa-heart"></i>
+                        Love Expressions
+                    </button>
+                    <button class="suggestion-btn" data-prompt="Give me tips for learning Filipino languages effectively">
+                        <i class="fas fa-graduation-cap"></i>
+                        Learning Tips
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <div class="nav-container">
+            <a href="translator.html" class="nav-item" data-tab="translator">
+                <i class="fas fa-language"></i>
+                <span class="nav-label">Translator</span>
+            </a>
+            <a href="ai-chat.html" class="nav-item active" data-tab="ai-chat">
+                <i class="fas fa-robot"></i>
+                <span class="nav-label">AI Chat</span>
+            </a>
+            <a href="maps.html" class="nav-item" data-tab="maps">
+                <i class="fas fa-map-marked-alt"></i>
+                <span class="nav-label">Maps</span>
+            </a>
+        </div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
